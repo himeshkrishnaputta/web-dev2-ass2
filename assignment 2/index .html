@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style (1).css" rel="stylesheet">
+</head>
+<body>
+    <div id="h1">
+        <h1>Smart Event Dashboard</h1>
+    </div>
+    <div id="page1">
+        <br>
+        <div id="leftbox">
+            <form id="form" onsubmit="EventData(event)">
+                <h1>Add New Event</h1>
+                <br>
+                <label id="Eventname">Event name:</label>
+                <input type="text" name="Eventname" placeholder="Enter event name ">
+                <label id="EventDate:">Event Date</label>
+                <input type="date" name="EventDate" placeholder="dd/mm/yyyy">
+                <label id="Category">Category:</label>
+                <select name="Category">
+                    <option>Conference</option>
+                    <option>Hackathon</option>
+                    <option>Cricket Match</option>
+                    <option>Ideathon</option>
+                </select>
+                <label id="textarea">Description</label>
+                <textarea placeholder="" name="textarea"></textarea>
+                <button type="submit">Add Event</button>
+            </form>
+        </div>
+        <div id="rightbox">
+            <h1>My Events</h1>
+            <div id="list">
+                
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
